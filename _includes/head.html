@@ -37,6 +37,10 @@
   <meta property="og:url" content="{{ page.url | absolute_url }}" />
   <meta property="og:image" content="{{ social_image | absolute_url }}" />
   <meta name="twitter:card" content="summary_large_image" />
+  {% if page.twitter_handle %}
+  <meta name="twitter:site" content="{{ page.twitter_handle | escape }}" />
+  <meta name="twitter:creator" content="{{ page.twitter_handle | escape }}" />
+  {% endif %}
   <meta name="twitter:title" content="{{ social_title | escape }}" />
   <meta name="twitter:description" content="{{ social_description | escape }}" />
   <meta name="twitter:image" content="{{ social_image | absolute_url }}" />
